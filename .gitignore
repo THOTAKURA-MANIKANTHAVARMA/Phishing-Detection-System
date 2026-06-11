@@ -1,0 +1,30 @@
+# XAMPP and project ignores
+# Logs and runtime files
+logs/
+logs/*
+tmp/
+temp/
+cache/
+mailoutput/
+
+# MySQL data
+mysql/data/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Editor files
+.vscode/
+*.suo
+*.user
+*.log
+
+# Backups
+*.bak
+*.old
+backup/
+
+# Sensible PHP ignores
+config.inc.php
+/.env
